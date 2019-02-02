@@ -6,4 +6,4 @@ We track bugs in GitHub issues - please register an account here at GitHub, and 
 
 ## Option #2
 
-Please e-mail to `ando at sqroot.eu`.
+Please e-mail to `support [@] improvision.eu`. Include a description of the bug (what was wrong). A screenshot and a description on how to reproduce the bug will be very helpful.
